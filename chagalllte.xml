@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote name="eightscrow" fetch="https://github.com/" />
+
+    <!-- Device trees -->
+    <project name="eightscrow/android_device_samsung_chagalllte"
+        path="device/samsung/chagalllte"
+        remote="eightscrow" revision="lineage-24.0" />
+
+    <project name="eightscrow/android_device_samsung_chagall-common"
+        path="device/samsung/chagall-common"
+        remote="eightscrow" revision="lineage-24.0" />
+
+    <project name="eightscrow/android_device_samsung_universal5420-common"
+        path="device/samsung/universal5420-common"
+        remote="eightscrow" revision="lineage-24.0" />
+
+    <!-- Kernel -->
+    <project name="eightscrow/android_kernel_samsung_exynos5420"
+        path="kernel/samsung/exynos5420"
+        remote="eightscrow" revision="lineage-24.0" />
+
+    <!-- Samsung hardware -->
+    <project name="eightscrow/android_hardware_samsung"
+        path="hardware/samsung"
+        remote="eightscrow" revision="lineage-24.0" />
+
+    <!-- Samsung SLSI hardware -->
+    <project name="LineageOS/android_hardware_samsung_slsi_exynos"
+        path="hardware/samsung_slsi/exynos"
+        remote="eightscrow" revision="lineage-18.1" />
+
+    <project name="LineageOS/android_hardware_samsung_slsi_exynos5"
+        path="hardware/samsung_slsi/exynos5"
+        remote="eightscrow" revision="lineage-18.1" />
+
+    <project name="exynos5420/android_hardware_samsung_slsi_exynos5420"
+        path="hardware/samsung_slsi/exynos5420"
+        remote="eightscrow" revision="lineage-18.1" />
+
+    <project name="LineageOS/android_hardware_samsung_slsi_openmax"
+        path="hardware/samsung_slsi/openmax"
+        remote="eightscrow" revision="lineage-18.1" />
+
+    <!-- SELinux policies -->
+    <project name="LineageOS/android_device_samsung_slsi_sepolicy"
+        path="device/samsung_slsi/sepolicy"
+        remote="eightscrow" revision="lineage-18.1" />
+
+    <!-- Proprietary vendor trees -->
+    <project name="exynos5420/android_vendor_samsung_chagalllte"
+        path="vendor/samsung/chagalllte"
+        remote="eightscrow" revision="lineage-18.1" />
+
+    <project name="exynos5420/android_vendor_samsung_chagall-common"
+        path="vendor/samsung/chagall-common"
+        remote="eightscrow" revision="lineage-18.1" />
+
+    <project name="exynos5420/android_vendor_samsung_universal5420-common"
+        path="vendor/samsung/universal5420-common"
+        remote="eightscrow" revision="lineage-18.1" />
+
+</manifest>
